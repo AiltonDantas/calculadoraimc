@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Tela de introdução -->
+  <div id="introScreen" class="screen">
+    <div class="container">
+      <h1>Bem-vindo!</h1>
+      <p>Calcule seu IMC de forma rápida e prática.</p>
+      <button id="startBtn">Começar</button>
+    </div>
+  </div>
+
+  <!-- Tela principal -->
+  <div id="mainScreen" class="screen hide">
+    <div class="container">
+      <h1>Calculadora de IMC</h1>
+      <div class="input-group">
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" placeholder="Ex: 70" step="0.1">
+      </div>
+      <div class="input-group">
+        <label for="altura">Altura (m):</label>
+        <input type="text" id="altura" placeholder="Ex: 1.75">
+      </div>
+      <button id="calcBtn">Calcular</button>
+      <button id="resetBtn">Resetar</button>
+
+      <div id="result" class="result-box" style="display:none;">
+        <p>Seu IMC: <span id="bmiValue">-</span></p>
+        <p>Classificação: <span id="bmiCat">-</span></p>
+        <div class="progress">
+          <div id="fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
